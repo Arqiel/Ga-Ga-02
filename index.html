@@ -1,0 +1,108 @@
+<!doctype html>
+<!-- ვაცხადებთ, რომ დოკუმენტი HTML5 სტანდარტით არის შექმნილი -->
+
+<html lang="en">
+  <!-- HTML დოკუმენტის დასაწყისი. lang="en" ნიშნავს, რომ გვერდის ენა ინგლისურია -->
+
+  <head>
+    <!-- აქ იწერება გვერდის ტექნიკური ინფორმაცია -->
+
+    <meta charset="UTF-8" />
+    <!-- განსაზღვრავს სიმბოლოების კოდირებას -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- უზრუნველყოფს გვერდის სწორად გამოჩენას ტელეფონებსა და სხვა მოწყობილობებზე -->
+
+    <title>Order Summary</title>
+    <!-- ვებგვერდის სათაური, რომელიც ბრაუზერის ჩანართში ჩანს -->
+
+    <link rel="stylesheet" href="style.css" />
+    <!-- HTML ფაილს ვუკავშირებთ CSS ფაილს, რომელიც დიზაინს განსაზღვრავს -->
+
+    <link rel="shortcut icon" href="./img/icon.svg" />
+    <!-- ვამატებთ პატარა ხატულას, რომელიც ბრაუზერის ჩანართში გამოჩნდება -->
+  </head>
+  <!-- head ნაწილის დასასრული -->
+
+  <body>
+    <!-- body შეიცავს ვებგვერდის ხილულ შინაარსს -->
+
+    <main>
+      <!-- main არის გვერდის მთავარი შინაარსის კონტეინერი -->
+
+      <article class="card">
+        <!-- article ქმნის დამოუკიდებელ შინაარსობრივ ბლოკს.
+             class="card" საშუალებას გვაძლევს CSS-ით გავაფორმოთ ეს ბლოკი -->
+
+        <header>
+          <!-- header არის ბარათის ზედა ნაწილი -->
+
+          <img
+            class="hero-image"
+            src="./img/Music_Flatline.png"
+            alt="Person listening to music"
+          />
+          <!-- img ტეგით ვამატებთ სურათს.
+                     class - CSS კლასის სახელი;
+                     src - სურათის მისამართი;
+                     alt - სურათის ტექსტური აღწერა -->
+        </header>
+        <!-- header ნაწილის დასასრული -->
+
+        <section class="card-content">
+          <!-- section ქმნის ბარათის შინაარსობრივ ნაწილს -->
+
+          <h1>Order Summary</h1>
+          <!-- h1 არის მთავარი სათაური -->
+
+          <p class="description">
+            You can now listen to millions of songs, audiobooks, and podcasts on
+            any device anywhere you like!
+          </p>
+          <!-- p ქმნის აბზაცს.
+                     class="description" გამოიყენება ტექსტის გასაფორმებლად -->
+
+          <section class="plan">
+            <!-- წლიური სააბონენტო გეგმის ბლოკი -->
+
+            <figure class="music-icon">♫</figure>
+            <!-- figure გამოიყენება ილუსტრაციის ან გრაფიკული
+                         ელემენტის მოსათავსებლად.
+                         აქ მოთავსებულია მუსიკის ნიშანი -->
+
+            <section class="plan-info">
+              <!-- წლიური გეგმის ინფორმაციის ბლოკი -->
+
+              <h3>Annual Plan</h3>
+              <!-- h3 არის მესამე დონის სათაური -->
+
+              <p>$59.99/year</p>
+              <!-- p აბზაცში მითითებულია წლიური გადასახადი -->
+            </section>
+            <!-- plan-info ბლოკის დასასრული -->
+
+            <a href="#">Change</a>
+            <!-- a ქმნის ბმულს.
+                         href განსაზღვრავს ბმულის მისამართს.
+                         # ამ შემთხვევაში დროებითი მისამართია -->
+          </section>
+          <!-- plan ბლოკის დასასრული -->
+
+          <button class="payment-button">Proceed to Payment</button>
+          <!-- button ქმნის ღილაკს.
+                     class="payment-button" საშუალებას გვაძლევს
+                     CSS-ით შევცვალოთ ღილაკის გარეგნობა -->
+
+          <p class="cancel">Cancel Order</p>
+          <!-- p ქმნის შეკვეთის გაუქმების ტექსტს.
+                     cancel არის CSS კლასის სახელი -->
+        </section>
+        <!-- card-content ნაწილის დასასრული -->
+      </article>
+      <!-- article ბარათის დასასრული -->
+    </main>
+    <!-- main ნაწილის დასასრული -->
+  </body>
+  <!-- body ნაწილის დასასრული -->
+</html>
+<!-- HTML დოკუმენტის დასასრული -->
